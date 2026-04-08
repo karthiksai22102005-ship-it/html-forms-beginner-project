@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background-color: #b6ffea;
+}
+
+.forms-wrap {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.form {
+    width: 100%;
+    max-width: 400px;
+    padding: 24px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.form h1 {
+    margin: 0 0 20px;
+    text-align: center;
+    color: #333;
+    font-size: 24px;
+}
+
+.inputfield {
+    margin-bottom: 14px;
+}
+
+.inputfield label {
+    display: block;
+    color: #555;
+    font-weight: 600;
+}
+
+.input-icon {
+    position: relative;
+    margin-top: 8px;
+}
+
+.input-icon i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #7a7a7a;
+    font-size: 18px;
+    pointer-events: none;
+}
+
+.icon-text {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    width: 22px;
+    height: 22px;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    background-color: #e7f4ec;
+    color: #2a7d34;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+.inputfield input[type="text"],
+.inputfield input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.input-icon input[type="text"],
+.input-icon input[type="password"] {
+    padding-left: 44px;
+    margin-top: 0;
+}
+
+.form input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 4px;
+    background-color: #4caf50;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 260ms ease, transform 260ms ease;
+}
+
+.form input[type="submit"]:hover {
+    background-color: #3f9a43;
+    transform: scale(0.96);
+}
+
+@media (max-width: 480px) {
+    .form {
+        padding: 18px;
+    }
+}
+
